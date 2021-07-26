@@ -1,0 +1,1 @@
+Welcome to the Action_OpenWRT_AutoBuild_Linksys_Devices wiki!
